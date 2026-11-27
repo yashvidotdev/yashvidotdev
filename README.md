@@ -10,8 +10,6 @@ I enjoy exploring technology, working with data and learning new things.
 - **Content Creation** - Creating skincare, beauty and lifestyle content and collaborating with brands.
 - **Teaching** - Working as a part-time tutor and sharing my knowledge with young learners.
 
-I believe there's always something new to learn, create and explore.
-
 *Just figuring life out.*
 
 ### Let's connect
